@@ -1,0 +1,92 @@
+/* Importação de Fontes Profissionais */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap');
+
+:root {
+  /* Paleta Light - Azul Marinho, Toques de Água e Sustentabilidade */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-alt: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --navy-main: #1e3a8a;
+  --navy-light: #3b82f6;
+  --accent-aqua: #0ea5e9;
+  --accent-green: #10b981;
+  --border-color: #e2e8f0;
+  --card-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+  --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.5);
+}
+
+[data-theme='dark'] {
+  /* Paleta Dark */
+  --bg-primary: #0b0f19;
+  --bg-secondary: #111827;
+  --bg-alt: #1f2937;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --navy-main: #3b82f6;
+  --navy-light: #60a5fa;
+  --accent-aqua: #38bdf8;
+  --accent-green: #34d399;
+  --border-color: #1f2937;
+  --card-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  --glass-bg: rgba(17, 24, 39, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: var(--transition-smooth);
+}
+
+/* Tipografia Humana e Sofisticada */
+h1, h2, h3 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Fonte Cursiva Elegante e Legível para Destaques */
+.cursive-text {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent-aqua);
+}
+
+/* Animações de Entrada (Scroll) e Efeitos */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}

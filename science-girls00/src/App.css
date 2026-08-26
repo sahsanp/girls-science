@@ -1,0 +1,665 @@
+/* Layout Utils */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+}
+
+.section-padding {
+  padding: 100px 0;
+}
+
+.bg-alt {
+  background-color: var(--bg-alt);
+}
+
+.center-title {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 60px auto;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: var(--navy-main);
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Navbar Component */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: var(--transition-smooth);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--navy-main);
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  transition: var(--transition-smooth);
+  position: relative;
+}
+
+.nav-links a:hover {
+  color: var(--navy-light);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--accent-aqua);
+  transition: var(--transition-smooth);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.theme-toggle {
+  background: var(--bg-alt);
+  border: 1px solid var(--border-color);
+  padding: 10px 20px;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: var(--text-primary);
+  transition: var(--transition-smooth);
+}
+
+.theme-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--card-shadow);
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 120px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-content {
+  flex: 1.2;
+}
+
+.hero-tag {
+  display: inline-block;
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--accent-green);
+  padding: 6px 16px;
+  border-radius: 99px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  line-height: 1.15;
+  color: var(--navy-main);
+  margin-bottom: 24px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 540px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: var(--navy-main);
+  color: #ffffff;
+  padding: 16px 36px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: var(--transition-smooth);
+  box-shadow: 0 10px 20px -10px var(--navy-main);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  background: var(--navy-light);
+  box-shadow: 0 15px 25px -8px var(--navy-light);
+}
+
+.hero-visual {
+  flex: 0.8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Planta Aquática em CSS Customizada para a Paleta */
+.water-plant-container {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.plant-leaf {
+  position: absolute;
+  background: linear-gradient(135deg, var(--accent-green), var(--navy-main));
+  border-radius: 80% 0 55% 50% / 55% 0 80% 50%;
+  transform-origin: bottom center;
+}
+
+.leaf-center {
+  width: 90px;
+  height: 140px;
+  bottom: 20px;
+  border-radius: 50% 50% 20% 20%;
+  opacity: 0.95;
+}
+
+.leaf-left {
+  width: 100px;
+  height: 110px;
+  bottom: 20px;
+  left: 20px;
+  transform: rotate(-35deg);
+}
+
+.leaf-right {
+  width: 100px;
+  height: 110px;
+  bottom: 20px;
+  right: 20px;
+  transform: rotate(35deg) scaleX(-1);
+}
+
+.water-line {
+  position: absolute;
+  width: 130%;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, var(--accent-aqua), transparent);
+  bottom: 20px;
+  border-radius: 99px;
+  opacity: 0.5;
+}
+
+/* Project Section Grid */
+.grid-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.text-block {
+  flex: 1.2;
+}
+
+.text-block p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.card-highlight {
+  flex: 0.8;
+}
+
+.card-box {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: var(--card-shadow);
+}
+
+.card-box h3 {
+  font-size: 1.5rem;
+  color: var(--navy-main);
+  margin-bottom: 24px;
+}
+
+.card-box ul {
+  list-style: none;
+}
+
+.card-box li {
+  position: relative;
+  padding-left: 28px;
+  margin-bottom: 16px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  font-size: 1.05rem;
+}
+
+.card-box li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--accent-green);
+  font-weight: 700;
+}
+
+/* Sensors Component */
+.sensor-flex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.sensor-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: var(--card-shadow);
+  transition: var(--transition-smooth);
+}
+
+.sensor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.1);
+}
+
+.sensor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.sensor-icon {
+  font-size: 1.8rem;
+  background: var(--bg-alt);
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+}
+
+.sensor-status {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--accent-green);
+  padding: 6px 14px;
+  border-radius: 99px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.sensor-card h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--navy-main);
+  margin-bottom: 16px;
+}
+
+.sensor-value-display {
+  background: var(--bg-alt);
+  padding: 16px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+
+.current-value {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--navy-main);
+  letter-spacing: -0.02em;
+}
+
+[data-theme='dark'] .current-value {
+  color: var(--navy-light);
+}
+
+.value-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+.sensor-notes-area {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sensor-notes-area label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.sensor-notes-area textarea {
+  width: 100%;
+  height: 80px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  resize: none;
+  font-size: 0.9rem;
+  transition: var(--transition-smooth);
+}
+
+.sensor-notes-area textarea:focus {
+  outline: none;
+  border-color: var(--accent-aqua);
+}
+
+/* Team Component */
+.group-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--navy-main);
+  margin-bottom: 32px;
+  position: relative;
+  padding-left: 16px;
+}
+
+.group-title::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 4px;
+  background: var(--accent-aqua);
+  border-radius: 99px;
+}
+
+.team-flex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.member-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: var(--card-shadow);
+  transition: var(--transition-smooth);
+}
+
+.member-card:hover {
+  transform: translateY(-4px);
+}
+
+.member-card.accent-border {
+  border-bottom: 3px solid var(--navy-main);
+}
+
+.member-avatar {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+}
+
+.member-card h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.role {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* Footer */
+.main-footer {
+  margin-top: auto;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+  padding: 32px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 968px) {
+  .hero-section, .grid-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-content p {
+    margin: 0 auto 40px auto;
+  }
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+  .navbar {
+    padding: 16px 24px;
+  }
+  .nav-links {
+    display: none;
+  }
+}
+/* ==========================================================================
+   ÍCONES ANIMADOS DO PAINEL DE SENSORES (SCIENCE GIRLS)
+   ========================================================================== */
+
+/* Container geral do ícone */
+.sensor-icon-animated {
+  width: 50px;
+  height: 50px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+/* 1. Ícone: Condutividade Elétrica (Raio Pulsante) */
+.icon-lightning {
+  width: 0; height: 0;
+  border-left: 10px solid transparent;
+  border-right: 15px solid transparent;
+  border-bottom: 25px solid #00adb5;
+  position: relative;
+  transform: skewX(-15deg);
+  animation: pulse-glow 1.5s infinite ease-in-out;
+}
+.icon-lightning::after {
+  content: ''; position: absolute;
+  top: 18px; left: -16px;
+  width: 0; height: 0;
+  border-left: 15px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 25px solid #00adb5;
+}
+@keyframes pulse-glow {
+  0%, 100% { transform: scale(1) skewX(-15deg); filter: drop-shadow(0 0 2px rgba(0,173,181,0.4)); }
+  50% { transform: scale(1.1) skewX(-15deg); filter: drop-shadow(0 0 10px rgba(0,173,181,0.8)); }
+}
+
+/* 2. Ícone: Turbidez (Gota Ondulante) */
+.icon-drop {
+  width: 24px; height: 24px;
+  background: #00adb5;
+  border-radius: 0 50% 50% 50%;
+  transform: rotate(-45deg);
+  animation: wave-drop 2s infinite ease-in-out;
+}
+@keyframes wave-drop {
+  0%, 100% { transform: rotate(-45deg) scale(1); }
+  50% { transform: rotate(-45deg) scale(1.08); border-radius: 15% 50% 50% 50%; }
+}
+
+/* 3. Ícone: pH da Água (Tubo de Ensaio Químico) */
+.icon-ph {
+  width: 14px; height: 30px;
+  border: 3px solid #00adb5;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  position: relative;
+}
+.icon-ph::before {
+  content: ''; position: absolute;
+  top: -4px; left: -5px;
+  width: 20px; height: 4px;
+  background: #00adb5;
+  border-radius: 2px;
+}
+.icon-ph::after {
+  content: ''; position: absolute;
+  bottom: 3px; left: 2px;
+  width: 10px; height: 12px;
+  background: #00adb5;
+  border-radius: 0 0 4px 4px;
+  animation: liquid-bubble 2.5s infinite ease-in-out;
+}
+@keyframes liquid-bubble {
+  0%, 100% { height: 12px; opacity: 0.8; }
+  50% { height: 18px; opacity: 1; }
+}
+
+/* 4. Ícone: CO2 (Folhas Respirando) */
+.icon-co2-leaf {
+  width: 20px; height: 20px;
+  background: #00adb5;
+  border-radius: 0 100%;
+  position: relative;
+  transform: rotate(45deg);
+  animation: leaf-breathe 3s infinite ease-in-out;
+}
+.icon-co2-leaf::after {
+  content: ''; position: absolute;
+  width: 16px; height: 16px;
+  background: rgba(0,173,181,0.6);
+  border-radius: 100% 0;
+  top: -5px; left: -10px;
+  transform: rotate(-90deg);
+}
+@keyframes leaf-breathe {
+  0%, 100% { transform: rotate(45deg) scale(1); }
+  50% { transform: rotate(45deg) scale(1.15); }
+}
+
+/* 5. Ícone: Luminosidade (Sol com Brilho Rotativo) */
+.icon-sun {
+  width: 20px; height: 20px;
+  border: 3px solid #00adb5;
+  border-radius: 50%;
+  position: relative;
+  animation: sun-spin 8s infinite linear;
+}
+.icon-sun::before {
+  content: ''; position: absolute;
+  top: -10px; left: 7px;
+  width: 3px; height: 6px;
+  background: #00adb5;
+  box-shadow: 0 26px #00adb5, -13px 13px #00adb5, 13px 13px #00adb5;
+}
+@keyframes sun-spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* 6. Ícone: Temperatura (Termômetro Térmico Dinâmico) */
+.icon-thermometer {
+  width: 8px; height: 26px;
+  background: #ccc;
+  border-radius: 4px;
+  position: relative;
+}
+.icon-thermometer::before {
+  content: ''; position: absolute;
+  bottom: -4px; left: -4px;
+  width: 16px; height: 16px;
+  background: #ba2640;
+  border-radius: 50%;
+}
+.icon-thermometer::after {
+  content: ''; position: absolute;
+  bottom: 4px; left: 2px;
+  width: 4px; height: 14px;
+  background: #ba2640;
+  border-radius: 2px;
+  animation: temp-rise 2s infinite ease-in-out;
+}
+@keyframes temp-rise {
+  0%, 100% { height: 10px; }
+  50% { height: 18px; }
+}
+
+/* 7. Ícone: ESP32-CAM (Câmera Tecnológica Moderna) */
+.icon-camera-tech {
+  width: 32px; height: 22px;
+  border: 3px solid #00adb5;
+  border-radius: 4px;
+  position: relative;
+}
+.icon-camera-tech::before {
+  content: ''; position: absolute;
+  top: -7px; left: 6px;
+  width: 14px; height: 5px;
+  background: #00adb5;
+  border-radius: 2px 2px 0 0;
+}
+.icon-camera-tech::after {
+  content: ''; position: absolute;
+  top: 3px; left: 8px;
+  width: 10px; height: 10px;
+  border: 2px solid #00adb5;
+  border-radius: 50%;
+  animation: cam-lens 2s infinite alternate ease-in-out;
+}
+@keyframes cam-lens {
+  0% { transform: scale(0.9); box-shadow: 0 0 2px rgba(0,173,181,0.5); }
+  100% { transform: scale(1.1); box-shadow: 0 0 8px rgba(0,173,181,0.9); }
+}
